@@ -600,7 +600,7 @@ a:hover {
     min-width: 0;
 }
 .news-date {
-    margin-left: 16px;
+    padding-left: 16px;
     font-size: 13px;
     font-style: italic;
     color: var(--ink-4);

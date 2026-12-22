@@ -82,9 +82,11 @@
   bold: false
   url: https://scholar.google.com/citations?user=RGNZ9-EAAAAJ&hl=en
 
-"Michael R. Lyu":
+"Michael R. Lyu": &michael_lyu
   bold: false
   url: http://www.cse.cuhk.edu.hk/lyu
+
+"Michael Lyu": *michael_lyu
 
 "Yulun Wu":
   bold: false
